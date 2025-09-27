@@ -9,8 +9,9 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
-import javax.swing.UnsupportedLookAndFeelException;
 import javax.swing.WindowConstants;
+
+import com.formdev.flatlaf.intellijthemes.materialthemeuilite.FlatMTGitHubDarkIJTheme;
 
 import ca.footeware.swing.journal.cards.EditorCard;
 import ca.footeware.swing.journal.cards.HomeCard;
@@ -58,17 +59,17 @@ public class Journal {
 	 * @param args
 	 */
 	public static void main(String[] args) {
-//		FlatMTGitHubDarkIJTheme.setup();
-//		UIManager.put("PasswordField.showRevealButton", true);
-//		UIManager.put("Button.buttonType", "roundRect");
-//		UIManager.put("PasswordField.showCapsLock", true);
+		FlatMTGitHubDarkIJTheme.setup();
+		UIManager.put("PasswordField.showRevealButton", true);
+		UIManager.put("Button.buttonType", "roundRect");
+		UIManager.put("PasswordField.showCapsLock", true);
 
-		try {
-			UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
-		} catch (UnsupportedLookAndFeelException | ClassNotFoundException | InstantiationException
-				| IllegalAccessException e) {
-			// handle exception
-		}
+//		try {
+//			UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+//		} catch (UnsupportedLookAndFeelException | ClassNotFoundException | InstantiationException
+//				| IllegalAccessException e) {
+//			// handle exception
+//		}
 
 		SwingUtilities.invokeLater(Journal::createAndShowGUI);
 	}
